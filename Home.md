@@ -1,0 +1,1 @@
+Welcome to the Secret Bad Guy Wiki! 
