@@ -1,14 +1,13 @@
-1. New account creation and login
-* Users can login.
-* Users cannot create or join a game until logged in.
 
-2. Create a game
+
+1. Create a game
+* Player must have a name to create a game.
 * Can create a game with 5 to 10 players.
 * Game scales amount of bad guys depending on players. Always has one Super Bad Guy.
 * Scales the board depending on players.
 * Randomly assigns each player a role after all users have joined.
 
-3. Joining games
+2. Joining games
 * games will be named after the user who creates the game.
 * games will be visible to all users.
 * users can click the game and enter a password to join the game.
