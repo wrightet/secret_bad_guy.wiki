@@ -16,6 +16,8 @@
 * Two tracks one good and one bad. 
 * Bad tracks have different abilities unlocked for president depending on track progress, and number of players.
 * Passes President role clockwise.
+* If voting fails three times a policy tile from top of pile is enacted.
+* If voting passes fail counter is reset to zero.
 
 4. Players
 * Have a role
@@ -27,3 +29,10 @@
 5. Winning
 * Good guys win if the good progress tracker is filled, or the Super Bad Guy is assassinated.
 * Bad guys win if the Super Bad Guy is elected chancellor after a certain amount of bad tiles are placed (depends on number of players), or the bad progress tracker is filled. 
+
+6. (Bonus) Voice Chat
+* Allow players to talk to one another.
+* create tokens to sign in with google or facebook.
+
+7. (Bonus) Mobile Version
+* Users can play on their phone.
